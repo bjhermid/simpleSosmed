@@ -1,0 +1,9 @@
+.env
+NOTEFORME.MD
+bin
+tmp
+
+# direnv
+.envrc
+.direnv/
+
